@@ -1,0 +1,73 @@
+
+
+
+while True para las opciones.
+
+
+Listas: Usuarios guarda los registros.
+
+Bucles: While True para el menú y for para recrorer usuarios.
+
+Funciones: registrar_usuario, mostrar_usuarios, contar_mayores.
+
+Condiciones: validaciones de nombre, edad y opciones del menú.
+
+Validaciones: se aseghra de que el nombre y la edad sean correctos.
+
+
+
+
+
+-------------------------------------------------------------------------------
+
+
+Sistema de Reservas de Transporte Escolar
+
+- Controlar las reservas y saber cuántos estudiantes usan cada ruta y cuánto dinero se recauda.
+
+
+1. Requerimiento 1:
+
+- Nombre del Estudiante
+- Ruta (Norte, Sur, Occidente, Oriente)
+- Cantidad de días
+- Costo total
+
+
+2. Requerimiento 2.
+
+- Control Total de Reservas.
+- Cantidad de reservas por ruta.
+- Ruta Sur.
+- Ruta Norte.
+- Ruta Occidente.
+- Ruta Oriente.
+- Total de dinero recaudado.
+
+Cantidad de reservas con descuento (si aplica).
+Reglas del Negocio:
+
+Costo por un día:
+
+- Ruta Sur ---> 30.000
+- Ruta Norte ---> 50.000
+- Ruta Oriente ---> 20.000
+- Ruta Occidente ---> 10.000
+
+días mayores a 20, aplicar 10% de descuento.
+
+- Registrar todas las reservas.
+- Mostrar todas las reservas.
+- Se repite hasta salir.
+- Resumen final con: 
+
+Total Reservas.
+Reservas por Ruta.
+Total recaudo.
+Promedio x escena.
+Cantidad de descuentos aplicados.
+Mostrar la ruta más usada.
+
+Mostrar reserva más costosa.
+Mostrar el porcentaje de erservas por ruta.
+

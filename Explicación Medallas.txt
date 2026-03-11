@@ -1,0 +1,60 @@
+
+
+5 primeras filas del dataset.
+
+df.info ---> muestra toda la información principal: num de registros, num columnas, tipo de dato de cada columna, cantidad de valores no nulos. 
+
+sirve para detectar valores nulos.
+ver si Oro/Plata/Bronce son numéricas.
+
+
+-----------------------------------------------------------------------------------
+
+df.describe()
+calcula ---> media, mediana, desviación estándar, mínimo, máximo, cuartiles para columnas numéricas.
+
+df = df.fillna(0)
+
+reemplaza cualquier valor vacío por 0
+
+luego se hace con el tipo de medallas para q no haya error al sumar.
+
+creación de nueva columna: total de medallas x país.
+
+total de medallas x país.
+
+agrupa x país y suma todas las medallas. si un país aparece varias veces, se sumen los resultados.
+
+país con más oro ---> devuelve el país que tiene el máximo valor en la columna Oro.
+
+País con medallas totales ---> el país líder absoluto en rendimiento.
+
+["total_medallas"].mean() ---> promedio x país.
+median() ---> punto central real.
+std() ---> desviación estándar. qué tan dispersos están los datos.
+
+si la desviación es alta ---> hay mucha desigualdad entre países.
+
+probabilidad, porque en pandas:
+
+True = 1,
+False = 0
+mean() = proporción
+
+
+Si 20 de 100 países tienen más de 10 medallas → 0.20 (20%).
+
+rankings:
+
+ordené de mayor a menor.
+
+luego se mostró el TOP 5 TOTAL.
+TOP 5 ORO.
+PAÍSES CON MENOS MEDALLAS.
+
+eso indica: potencias deportivas.
+países con bajo rendimiento deportivo.
+
+value_counts() ---> se obtiene cuántos países hay en cada nivel.
+
+Esto convierte números en información estratégica.

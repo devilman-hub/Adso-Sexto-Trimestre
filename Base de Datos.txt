@@ -1,0 +1,22 @@
+
+CREATE TABLE estudiantes (
+
+id INT AUTO_INCREMENT PRIMARY KEY,
+Nombre VARCHAR(100),
+Edad INT,
+Carrera VARCHAR(100),
+Nota1 FLOAT,
+Nota2 FLOAT,
+Nota3 FLOAT,
+Promedio FLOAT,
+Desempeno VARCHAR(20)
+);
+
+Tabla de usuarios (
+
+id INT AUTO_INCREMENT PRIMARY KEY,
+username VARCHAR(50),
+password VARCHAR(255),
+rol VARCHAR(20)
+
+

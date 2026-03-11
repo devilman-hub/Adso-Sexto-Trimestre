@@ -1,0 +1,35 @@
+
+
+lee
+limpia
+filtra
+calcula
+prepara los datos
+
+
+Tipos de datos Panda.
+
+- series: estructura de una dimensión.
+- dataframe: estructura d dos dimensiones (tablas).
+- panel: estructura de tres dimensiones (cubos).
+
+data.
+
+-----------------------------------------------------
+
+
+Librerías a instalar en el Python para archivos Excel.
+
+
+pip install pandas.
+pip install pandas openpyxl
+
+
+df es DataFrame:
+- Una tabla
+- Filas ---> Registros (Estudiantes)
+- Columnas ---> Datos (minerías, nombres, etc).
+
+Página para estudiar las librerías de Pandas.
+
+https://aprendeconalf.es/docencia/python/manual/pandas/
